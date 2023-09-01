@@ -21,5 +21,7 @@ In an abstract way we have
 * `Line` : Python list
 * `Content` : Python list
 
+Which implies:
+
      Content = (Line(Values)[])[]
      
