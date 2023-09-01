@@ -1,8 +1,9 @@
 You can run a significance test to see how good two values matches eachother.
 
+# How to
 Execute the .py script. The programm asks you the `value` and the `uncertainty` of two variables. You then enter the `wished difference` between the values and the programm tells you how good the `match` is.
 
-A match over 95 % is successfull.
+A match over 95 % is successfull. You then get a Latex ready text with a table of the test parameters.
 
 # Theorie
 We have to dive a bit in the theorie to understand the code.
