@@ -1,5 +1,8 @@
 This allows you to transform a .dat file to a python list or write a .dat from a python list!
 
+# How to
+Just call the following functions in your `.py` scripts.
+
 * `open_data(path : str)` takes a path and return a list of lines, where each line is a list of values.
 * `write_data_to_file(path : str, data: list) ` takes a TamDat formated list and outputs a .dat file at the given path.
 
