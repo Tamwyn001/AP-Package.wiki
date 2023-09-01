@@ -5,7 +5,7 @@ Color your python console Output with [Enhanced Terminal](https://github.com/Tam
 Open and write file with .
 
 ### Latex
-Transform a csv list to a latex formated table with .
+Transform a csv list to a latex formated table with [Transform Exel To Latex](https://github.com/Tamwyn001/AP-Package/wiki/Exel-Table-To-Latex-Table).
 
 ### Satistics
-Run a significance test bewtenn two values with (Latex Ready).
+Run a significance test bewtenn two values with (Latex Ready). 
