@@ -7,7 +7,7 @@ A match over 95 % is successfull.
 ### Theorie
 We have to dive a bit in the theorie to understand the code.
 
-We take in accound two values with there respective uncertainty: `A`, `u(A)`, B, `u(B)`.
+We take in accound two values with there respective uncertainty: `A`, `u(A)`, `B`, `u(B)`.
 
 Concidering the rules of the normal distribution, the probaility that a the difference `d` has at least `t` standart deviation from the wished difference `d_wished` is given by the gauss error function:
 
