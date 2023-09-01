@@ -31,7 +31,7 @@ We then just comput `1 - P(in)` as the `match`  and output a text with a latex r
 ## Computation of ProbaGaussIn.dat
 We have a cpp code called `GenerateGaussErrorFunction.cpp`. The taks is to generate an array of `Data` wdich are used to store a `t` asnd the associated probability `P(in)`. We calculate the value at a given `t` with the methode `gauss_at_point()`. For each `t` in range `z in [-5,5]` we integrate (Rieman) the values from -t to t. The output is then written in the `ProbaGaussIn.dat` file. 
 
-As we increase the precision, we get more value and precision over t but also more precision over `P(in)`, then this is a Rieman integral.
+As we increase the precision, we get more value and precision over `t` but also more precision over `P(in)`, then this is a Rieman integral.
 
 
 
