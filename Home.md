@@ -9,4 +9,4 @@ Open and write file with [Read and Write File](https://github.com/Tamwyn001/AP-P
 Transform a csv list to a latex formated table with [Transform Exel To Latex](https://github.com/Tamwyn001/AP-Package/wiki/Exel-Table-To-Latex-Table).
 
 ### Satistics
-Run a significance test bewtenn two values with (Latex Ready). 
+Test how much two values match eachother with [Significance Test](https://github.com/Tamwyn001/AP-Package/wiki/Significance-Test) (Latex Ready). 
