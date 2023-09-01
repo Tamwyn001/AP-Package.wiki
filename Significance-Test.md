@@ -11,7 +11,7 @@ We take in accound two values with there respective uncertainty: `A`, `u(A)`, `B
 
 Concidering the rules of the normal distribution, the probaility that a the difference `d` has at least `t` standart deviation from the wished difference `d_wished` is given by the gauss error function. 
 
-We have `d = abs(A -B)` ,`u(d) = sqrt(u(A)^2 + u(B)^2)` and `t = abs(d - d_erw)/u(d)`
+We have `d = abs(A -B)` ,`u(d) = sqrt(u(A)^2 + u(B)^2)` and `t = abs(d - d_wish)/u(d)`
 
 ![image](https://github.com/Tamwyn001/AP-Package/assets/50194395/510073ce-3b41-44a2-90d5-5eb291444bb2)
 
