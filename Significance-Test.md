@@ -26,6 +26,8 @@ We ask the user for all the values `A`, `u(A)`, `B`, `u(B)` and `d_wished`. We c
 
 There is the file `ProbaGaussIn.dat` wich gives these values for `t \in [0,5]` for bigger t we have `t = 1`. This file handles t with a precision of 0.0001.
 
+We then just comput `1 - P(in)` as the `match`  and output a text with a latex ready table featuring: `A`, `B`, `d`, `d_wished`, `t` and `match`.
+
 ## Computation of ProbaGaussIn.dat
 We have a cpp code called `GenerateGaussErrorFunction.cpp`. The taks is to generate an array of `Data` wdich are used to store a `t` asnd the associated probability `P(in)`. We calculate the value at a given `t` with the methode `gauss_at_point()`. For each `t` in range `z in [-5,5]` we integrate (Rieman) the values from -t to t. The output is then written in the `ProbaGaussIn.dat` file. 
 
