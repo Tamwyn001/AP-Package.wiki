@@ -1,0 +1,1 @@
+Enter a set of value and their unscertainty to calculate the weighted mean value of the set.
